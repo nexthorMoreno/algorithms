@@ -1,10 +1,12 @@
-package co.com.bitstack.strings;
+package org.tharmony.algorithm.stralg;
 
+/**
+ * Complexity: O(n)
+ */
 public class Palindrome {
 
     public static void main(String[] args) {
-        Palindrome m = new Palindrome();
-        String text = "ama";
+        String text = "radar";
         char[] arr = text.toCharArray();
         StringBuilder b = new StringBuilder();
 

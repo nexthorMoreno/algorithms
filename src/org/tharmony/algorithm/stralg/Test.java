@@ -1,4 +1,4 @@
-package co.com.bitstack.strings;
+package org.tharmony.algorithm.stralg;
 
 public class Test {
     public static void main(String[] args) {
